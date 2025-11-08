@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InstaApp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>📸 InstaApp</h1>
+      <nav>
+        <button id="logoutBtn" class="hidden">Logout</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="authSection">
+        <h2>Login or Register</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="email" id="email" placeholder="Email (for register)">
+        <input type="password" id="password" placeholder="Password">
+        <div class="auth-buttons">
+          <button id="loginBtn">Login</button>
+          <button id="registerBtn">Register</button>
+        </div>
+      </section>
+
+      <section id="feedSection" class="hidden">
+        <div class="post-form">
+          <textarea id="caption" placeholder="What's on your mind?"></textarea>
+          <input type="file" id="imageUpload">
+          <button id="postBtn">Post</button>
+        </div>
+
+        <div id="feed"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

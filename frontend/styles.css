@@ -1,0 +1,71 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #fafafa;
+  color: #333;
+}
+header {
+  background: white;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main {
+  max-width: 600px;
+  margin: 1rem auto;
+  padding: 1rem;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #0095f6;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover {
+  background: #007dd9;
+}
+.hidden {
+  display: none;
+}
+.post {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-top: 1rem;
+  overflow: hidden;
+}
+.post img {
+  width: 100%;
+  display: block;
+}
+.post .info {
+  padding: 10px;
+}
+.comment-box {
+  display: flex;
+  gap: 5px;
+  margin-top: 5px;
+}
+.comment-box input {
+  flex: 1;
+}
+.comment {
+  padding: 5px 0;
+  font-size: 14px;
+}
+.likes {
+  color: #e74c3c;
+  cursor: pointer;
+  user-select: none;
+}
